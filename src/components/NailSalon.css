@@ -1,0 +1,191 @@
+
+.nail-salon-page {
+  background: #f8fafc;
+  min-height: 100vh;
+  padding: 65px 0;
+  color: #334155;
+}
+
+.nail-salon-container {
+  width: 84%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Back link */
+.nail-salon-back {
+  display: inline-block;
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 30px;
+  transition: color 0.2s ease;
+}
+
+.nail-salon-back:hover {
+  color: #1d4ed8;
+}
+
+/* Page heading */
+.nail-salon-header {
+  margin-bottom: 40px;
+}
+
+.project-label {
+  display: inline-block;
+  background: #dbeafe;
+  color: #1d4ed8;
+  padding: 7px 13px;
+  border-radius: 5px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+
+.nail-salon-header h1 {
+  color: #0f172a;
+  font-size: 2.7rem;
+  font-weight: 750;
+  line-height: 1.2;
+  margin-bottom: 18px;
+  letter-spacing: -1px;
+}
+
+.nail-salon-header p {
+  color: #64748b;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  max-width: 750px;
+}
+
+/* Content sections */
+.nail-salon-section {
+  background: #ffffff;
+  padding: 32px;
+  border: 1px solid #e8edf4;
+  border-radius: 14px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 18px rgba(15, 23, 42, 0.035);
+}
+
+.nail-salon-section h2 {
+  color: #0f172a;
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin-bottom: 22px;
+  padding-bottom: 13px;
+  border-bottom: 2px solid #eff6ff;
+  position: relative;
+}
+
+.nail-salon-section h2::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 48px;
+  height: 2px;
+  background: #3b82f6;
+}
+
+.nail-salon-section p {
+  color: #475569;
+  font-size: 0.98rem;
+  line-height: 1.85;
+  margin-bottom: 14px;
+}
+
+.nail-salon-section p:last-child {
+  margin-bottom: 0;
+}
+
+/* Feature cards */
+.nail-salon-features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.nail-salon-feature {
+  background: #f8fafc;
+  padding: 22px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nail-salon-feature:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(15, 23, 42, 0.06);
+}
+
+.nail-salon-feature h3 {
+  color: #1e40af;
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.nail-salon-feature p {
+  color: #64748b;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Technologies */
+.nail-salon-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nail-salon-tech span {
+  background: #eff6ff;
+  color: #1d4ed8;
+  padding: 9px 17px;
+  border: 1px solid #dbeafe;
+  border-radius: 7px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Application screenshot */
+.nail-salon-preview {
+  margin-top: 22px;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.07);
+}
+
+.nail-salon-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .nail-salon-page {
+    padding: 40px 0;
+  }
+
+  .nail-salon-container {
+    width: 90%;
+  }
+
+  .nail-salon-header h1 {
+    font-size: 2.1rem;
+  }
+
+  .nail-salon-section {
+    padding: 23px;
+  }
+
+  .nail-salon-features {
+    grid-template-columns: 1fr;
+  }
+}

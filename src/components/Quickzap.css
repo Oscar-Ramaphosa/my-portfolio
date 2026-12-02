@@ -1,0 +1,407 @@
+
+.quickzap-page {
+  color: #1E293B;
+}
+
+/* Project introduction */
+.quickzap-hero {
+  padding: 55px 0 90px;
+  background:
+    radial-gradient(
+      ellipse at right top,
+      rgba(96, 165, 250, 0.16),
+      transparent 60%
+    );
+}
+
+.back-link {
+  display: inline-block;
+  color: #64748B;
+  font-size: 14px;
+  margin-bottom: 55px;
+  transition: color 0.3s ease;
+}
+
+.back-link:hover {
+  color: #2563EB;
+}
+
+.quickzap-hero-content {
+  max-width: 850px;
+}
+
+.quickzap-hero-content h1 {
+  color: #0F172A;
+  font-size: clamp(48px, 7vw, 76px);
+  line-height: 1.1;
+  margin-bottom: 18px;
+}
+
+.quickzap-hero-content h1 span {
+  color: #2563EB;
+}
+
+.quickzap-hero-content h2 {
+  color: #334155;
+  font-size: clamp(20px, 3vw, 27px);
+  font-weight: 500;
+  margin-bottom: 22px;
+}
+
+.quickzap-hero-content > p {
+  max-width: 700px;
+  color: #64748B;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.quickzap-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.quickzap-tags span {
+  padding: 8px 13px;
+  background: #EFF6FF;
+  border: 1px solid #DBEAFE;
+  border-radius: 7px;
+  color: #1E40AF;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Section headings */
+.quickzap-section-heading {
+  margin-bottom: 35px;
+}
+
+.quickzap-section-heading h2 {
+  color: #0F172A;
+  font-size: 36px;
+}
+
+.quickzap-section-heading h2 span {
+  color: #2563EB;
+}
+
+/* Overview */
+.quickzap-overview {
+  padding: 80px 0;
+}
+
+.quickzap-overview-content {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 55px;
+  align-items: start;
+}
+
+.quickzap-overview-content > div:first-child p {
+  color: #64748B;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+.quickzap-overview-card {
+  padding: 28px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #DBEAFE;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.04);
+}
+
+.quickzap-overview-card h3 {
+  color: #0F172A;
+  font-size: 18px;
+  margin-bottom: 22px;
+}
+
+.overview-stat {
+  display: flex;
+  flex-direction: column;
+  padding: 15px 0;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.overview-stat:last-child {
+  border-bottom: none;
+}
+
+.overview-stat strong {
+  color: #2563EB;
+  font-size: 24px;
+}
+
+.overview-stat span {
+  color: #64748B;
+  font-size: 13px;
+}
+
+/* Challenge */
+.quickzap-challenge {
+  padding: 80px 0;
+  background: rgba(239, 246, 255, 0.55);
+}
+
+.challenge-content {
+  max-width: 800px;
+}
+
+.challenge-content p {
+  color: #64748B;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+/* Solution and key features */
+.quickzap-features {
+  padding: 80px 0;
+}
+
+.features-intro {
+  max-width: 650px;
+  color: #64748B;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-top: 15px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-top: 40px;
+}
+
+.feature-card {
+  padding: 30px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease,
+              border-color 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  border-color: #BFDBFE;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+}
+
+.feature-icon {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2563EB;
+  background: #EFF6FF;
+  border-radius: 12px;
+  margin-bottom: 22px;
+}
+
+.feature-card h3 {
+  color: #0F172A;
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.feature-card p {
+  color: #64748B;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Add inside your existing responsive media query */
+@media (max-width: 768px) {
+  .quickzap-features {
+    padding: 65px 0;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .feature-card {
+    padding: 25px;
+  }
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .quickzap-hero {
+    padding: 35px 0 65px;
+  }
+
+  .back-link {
+    margin-bottom: 40px;
+  }
+
+  .quickzap-overview,
+  .quickzap-challenge {
+    padding: 65px 0;
+  }
+
+  .quickzap-section-heading h2 {
+    font-size: 30px;
+  }
+
+  .quickzap-overview-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+
+/* System architecture */
+.quickzap-architecture {
+  padding: 80px 0;
+  background: rgba(239, 246, 255, 0.45);
+}
+
+.architecture-intro {
+  max-width: 650px;
+  color: #64748B;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-top: 15px;
+}
+
+.architecture-diagram {
+  max-width: 950px;
+  margin: 45px auto 0;
+}
+
+.architecture-clients {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.architecture-card {
+  position: relative;
+  padding: 25px;
+  background: #FFFFFF;
+  border: 1px solid #DBEAFE;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.architecture-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  color: #2563EB;
+  background: #EFF6FF;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.architecture-card h3 {
+  color: #0F172A;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.architecture-card > p {
+  color: #2563EB;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.architecture-detail {
+  display: block;
+  color: #64748B;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.architecture-connection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 15px 0;
+}
+
+.architecture-connection > span {
+  color: #64748B;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.architecture-line {
+  height: 30px;
+  width: 1px;
+  background: #93C5FD;
+  position: relative;
+}
+
+.architecture-line span {
+  position: absolute;
+  bottom: -7px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #2563EB;
+  font-size: 20px;
+}
+
+.architecture-api {
+  max-width: 500px;
+  margin: 0 auto;
+  border: 1px solid #93C5FD;
+  background: #F8FBFF;
+}
+
+.architecture-database {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.architecture-note {
+  max-width: 950px;
+  margin: 35px auto 0;
+  padding: 22px 25px;
+  background: #FFFFFF;
+  border-left: 3px solid #2563EB;
+  border-radius: 8px;
+}
+
+.architecture-note strong {
+  display: block;
+  color: #0F172A;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.architecture-note p {
+  color: #64748B;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Add these rules inside your existing responsive media query */
+@media (max-width: 768px) {
+  .quickzap-architecture {
+    padding: 65px 0;
+  }
+
+  .architecture-clients {
+    grid-template-columns: 1fr;
+  }
+
+  .architecture-card {
+    padding: 22px;
+  }
+}
+
+

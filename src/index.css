@@ -1,0 +1,45 @@
+
+/* Import Inter font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global page styling */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(
+      ellipse at left center,
+      rgba(2, 28, 59, 0.22) 0%,
+      transparent 55%
+    ),
+    radial-gradient(
+      ellipse at right center,
+      rgba(1, 21, 46, 0.22) 0%,
+      transparent 55%
+    ),
+    #FFFFFF;
+
+  color: #1E293B;
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+}
+/* Remove default link styling */
+a {
+  text-decoration: none;
+}
+
+/* Main content container */
+.container {
+  width: 84%;
+  max-width: 1120px;
+  margin: 0 auto;
+}

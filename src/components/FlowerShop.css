@@ -1,0 +1,148 @@
+
+.flower-shop-page {
+  min-height: 100vh;
+  padding: 50px 0 80px;
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+.flower-shop-container {
+  width: 84%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.flower-shop-back {
+  display: inline-block;
+  margin-bottom: 35px;
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.flower-shop-back:hover {
+  color: #1d4ed8;
+}
+
+.flower-shop-header {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.flower-shop-header h1 {
+  margin-bottom: 15px;
+  color: #0f172a;
+  font-size: 2.6rem;
+}
+
+.flower-shop-header p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #64748b;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.flower-shop-section {
+  margin-bottom: 35px;
+  padding: 30px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+}
+
+.flower-shop-section h2 {
+  margin-bottom: 18px;
+  color: #0f172a;
+  font-size: 1.5rem;
+}
+
+.flower-shop-section p {
+  margin-bottom: 12px;
+  color: #64748b;
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+/* Features */
+
+.flower-shop-features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.flower-shop-feature {
+  padding: 20px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.flower-shop-feature h3 {
+  margin-bottom: 10px;
+  color: #2563eb;
+  font-size: 1.05rem;
+}
+
+.flower-shop-feature p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* Technologies */
+
+.flower-shop-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.flower-shop-tech span {
+  padding: 9px 15px;
+  border-radius: 20px;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+  .flower-shop-container {
+    width: 90%;
+  }
+
+  .flower-shop-header h1 {
+    font-size: 2rem;
+  }
+
+  .flower-shop-section {
+    padding: 22px;
+  }
+
+  .flower-shop-features {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .flower-shop-page {
+    padding-top: 30px;
+  }
+
+  .flower-shop-header h1 {
+    font-size: 1.7rem;
+  }
+
+  .flower-shop-header p {
+    font-size: 1rem;
+  }
+
+  .flower-shop-section h2 {
+    font-size: 1.3rem;
+  }
+}

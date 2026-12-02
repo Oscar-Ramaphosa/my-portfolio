@@ -1,0 +1,200 @@
+
+.image-compressor-page {
+  background: #f8fafc;
+  min-height: 100vh;
+  padding: 65px 0;
+  color: #334155;
+}
+
+.image-compressor-container {
+  width: 84%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Back link */
+.image-compressor-back {
+  display: inline-block;
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.image-compressor-back:hover {
+  color: #1d4ed8;
+}
+
+/* Page heading */
+.image-compressor-header {
+  margin-bottom: 40px;
+}
+
+.image-compressor-header h1 {
+  color: #0f172a;
+  font-size: 2.7rem;
+  font-weight: 750;
+  line-height: 1.2;
+  margin-bottom: 18px;
+  letter-spacing: -1px;
+}
+
+.image-compressor-header p {
+  color: #64748b;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  max-width: 750px;
+}
+
+/* Content sections */
+.image-compressor-section {
+  background: #ffffff;
+  padding: 32px;
+  border: 1px solid #e8edf4;
+  border-radius: 14px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 18px rgba(15, 23, 42, 0.035);
+}
+
+.image-compressor-section h2 {
+  color: #0f172a;
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin-bottom: 22px;
+  padding-bottom: 13px;
+  border-bottom: 2px solid #eff6ff;
+  position: relative;
+}
+
+.image-compressor-section h2::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 48px;
+  height: 2px;
+  background: #3b82f6;
+}
+
+.image-compressor-section p {
+  color: #475569;
+  font-size: 0.98rem;
+  line-height: 1.85;
+  margin-bottom: 14px;
+}
+
+.image-compressor-section p:last-child {
+  margin-bottom: 0;
+}
+
+/* Workflow steps */
+.image-compressor-steps {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.image-compressor-step {
+  background: #f8fafc;
+  padding: 22px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.image-compressor-step span {
+  display: inline-block;
+  color: #2563eb;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.image-compressor-step h3 {
+  color: #1e293b;
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.image-compressor-step p {
+  color: #64748b;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Feature cards */
+.image-compressor-features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.image-compressor-feature {
+  background: #f8fafc;
+  padding: 22px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.image-compressor-feature:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(15, 23, 42, 0.06);
+}
+
+.image-compressor-feature h3 {
+  color: #1e40af;
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.image-compressor-feature p {
+  color: #64748b;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Technologies */
+.image-compressor-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.image-compressor-tech span {
+  background: #eff6ff;
+  color: #1d4ed8;
+  padding: 9px 17px;
+  border: 1px solid #dbeafe;
+  border-radius: 7px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .image-compressor-page {
+    padding: 40px 0;
+  }
+
+  .image-compressor-container {
+    width: 90%;
+  }
+
+  .image-compressor-header h1 {
+    font-size: 2.1rem;
+  }
+
+  .image-compressor-section {
+    padding: 23px;
+  }
+
+  .image-compressor-steps,
+  .image-compressor-features {
+    grid-template-columns: 1fr;
+  }
+}

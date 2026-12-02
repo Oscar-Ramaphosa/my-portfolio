@@ -1,0 +1,125 @@
+
+.experience-section {
+  padding: 100px 0;
+  background: transparent;
+}
+
+/* Section heading */
+.experience-heading {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 55px;
+}
+
+.experience-heading h2 {
+  color: #0F172A;
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.experience-heading h2 span {
+  color: #2563EB;
+}
+
+.experience-heading > p:last-child {
+  color: #64748B;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Experience timeline */
+.experience-timeline {
+  max-width: 850px;
+  margin: 0 auto;
+  position: relative;
+  padding-left: 30px;
+  border-left: 2px solid #BFDBFE;
+}
+
+/* Experience card */
+.experience-card {
+  position: relative;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #DBEAFE;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.04);
+}
+
+/* Timeline dot */
+.experience-card::before {
+  content: '';
+  position: absolute;
+  left: -39px;
+  top: 35px;
+  width: 14px;
+  height: 14px;
+  background: #2563EB;
+  border: 3px solid #FFFFFF;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #BFDBFE;
+}
+
+/* Date */
+.experience-date {
+  color: #2563EB;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* Job details */
+.experience-details h3 {
+  color: #0F172A;
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.experience-details h4 {
+  color: #1E40AF;
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.experience-details p {
+  color: #64748B;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+/* Responsibilities */
+.experience-details ul {
+  padding-left: 20px;
+}
+
+.experience-details ul li {
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .experience-section {
+    padding: 70px 0;
+  }
+
+  .experience-heading h2 {
+    font-size: 32px;
+  }
+
+  .experience-timeline {
+    padding-left: 22px;
+  }
+
+  .experience-card {
+    padding: 22px;
+  }
+
+  .experience-card::before {
+    left: -31px;
+  }
+}

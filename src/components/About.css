@@ -1,0 +1,87 @@
+
+.about-section {
+  padding: 100px 0;
+  background: transparent;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 70px;
+  align-items: center;
+}
+
+/* Section heading */
+.section-label {
+  color: #2563EB;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.about-text h2 {
+  color: #0F172A;
+  font-size: 38px;
+  margin-bottom: 25px;
+}
+
+.about-text h2 span {
+  color: #2563EB;
+}
+
+.about-text p:not(.section-label) {
+  color: #64748B;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+/* Highlight cards */
+.about-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.highlight-card {
+  padding: 24px;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid #DBEAFE;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.04);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.highlight-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.1);
+}
+
+.highlight-card h3 {
+  color: #1E3A8A;
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.highlight-card p {
+  color: #64748B;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .about-section {
+    padding: 70px 0;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .about-text h2 {
+    font-size: 32px;
+  }
+}
