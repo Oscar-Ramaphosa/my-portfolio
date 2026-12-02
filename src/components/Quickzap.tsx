@@ -1,5 +1,5 @@
 import Footer from './Footer'
-import './QuickZap.css'
+import './Quickzap.css'
 import {
   Keyboard,
   LayoutDashboard,
